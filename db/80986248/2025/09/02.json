@@ -1,0 +1,721 @@
+{
+  "atendimentos": [
+    {
+      "id": "1",
+      "data": "2025-09-02T14:04:02.618Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T14:05:04.769Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:00:18.662Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:00:22.796Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:00:25.623Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:00:28.393Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:41:10.926Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "descricao": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "descricao": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "descricao": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:41:33.782Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "tipodescricao": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "tipodescricao": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "tipodescricao": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:41:48.266Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "tipo": "terminal",
+              "descricao": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "tipo": "terminal",
+              "descricao": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "tipo": "terminal",
+              "descricao": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:41:54.691Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "tipo": "terminal",
+              "descricao": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "tipo": "terminal",
+              "descricao": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "tipo": "controle",
+              "descricao": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:42:07.240Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X"
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:42:21.987Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "tipo": "terminal",
+              "descricao": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "tipo": "terminal",
+              "descricao": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "tipo": "controle",
+              "descricao": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-09-02T22:45:56.123Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "realizado": true,
+          "produto": [
+            {
+              "tipo": "terminal",
+              "descricao": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "tipo": "terminal",
+              "descricao": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "tipo": "controle",
+              "descricao": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

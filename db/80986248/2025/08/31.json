@@ -1,0 +1,116 @@
+{
+  "atendimentos": [
+    {
+      "id": "1",
+      "data": "2025-08-31T19:48:49.718Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1",
+      "data": "2025-08-31T19:50:55.351Z",
+      "consultor": "80000001",
+      "cliente": {
+        "nome": "teste",
+        "documento": {
+          "cpf": "123.456.789-00",
+          "rg": {
+            "numero": "MG-12.345.678",
+            "orgao": "SSP"
+          }
+        },
+        "nomeMae": "Maria Silva",
+        "dataNasc": "1990-05-20",
+        "contato": {
+          "email": "joao.silva@email.com",
+          "numero": "(31) 91234-5678"
+        },
+        "endereco": {
+          "cep": "30123-456",
+          "rua": "Rua das Flores",
+          "bairro": "Centro",
+          "numero": "123",
+          "complemento": "Apto 101"
+        }
+      },
+      "atendimento": {
+        "senha": true,
+        "procura": "Serviço X",
+        "venda": {
+          "produto": [
+            {
+              "nome": "Produto A",
+              "valor": "150.00"
+            },
+            {
+              "nome": "Produto B",
+              "valor": "200.00"
+            }
+          ],
+          "servico": [
+            {
+              "nome": "Serviço Y",
+              "valor": "300.00"
+            }
+          ],
+          "contrato": [
+            {
+              "ged": "GED123",
+              "ordem": "001"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
